@@ -1,0 +1,239 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(hero-bg.png);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 1024px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+}
+
+.hero_text {
+    margin-left: 20px;
+    font-family: Inter, sans-serif;
+    font-size: 30.4px;
+    line-height: 100%;
+    color: #ffff;
+}
+
+.burger-menu {
+    display: none;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+.containers {
+    display: flex;
+    align-items: center;
+    gap: 20px;   
+}
+
+.containers a {
+    font-family: Inter, sans-serif;
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+}
+
+.containers button {
+    font-size: larger;
+    background: none;
+    color: white;
+    border: 2px solid #ffff;
+    border-radius: 10px;
+    width: 153px;
+    height: 42px;
+    cursor: pointer;
+}
+
+.bottom-text {
+    margin-left: 72px;
+}
+
+.white-box {
+    margin-top: 285px;
+    width: 90px; 
+    height: 15px;
+    background-color: white;
+}
+
+.bottom-text h1 {
+    font-family: Libre Caslon Display, serif;
+    font-weight: 400;
+    font-size: 70px;
+    color: white; 
+    width: 748px;
+    height: 198px; 
+}
+
+.text {
+    font-family: Inter, sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    width: 528px;
+    color: antiquewhite;
+}
+
+.bottom-text button {
+    font-size: larger;
+    background: none;
+    color: white;
+    border: 2px solid #ffff;
+    border-radius: 10px;
+    width: 153px;
+    height: 42px;
+    cursor: pointer;
+}
+
+h2 {
+    margin-left: 72px;
+    margin-top: 50px;
+    font-family: Inter, sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+}
+
+.second {
+    width: 90%;
+    display: flex;
+    margin-left: 5%;
+    margin-right: 5%;
+    gap: 24px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.boxes {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.boxes span {
+    font-family: Inter, sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    color: #B7B7B7;
+}
+
+.boxes img { 
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+}
+
+.boxes h3 {
+    font-family: Inter, sans-serif;
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+.boxes a {
+    color: #D9852C;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media (max-width: 1024px) {
+    .hero {
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .burger-menu {
+        display: block;
+    }
+
+    .containers {
+        display: none;
+    }
+    
+    .second {
+        flex-wrap: wrap;
+    }
+
+    .boxes {
+        width: calc(50% - 12px);
+        flex: none;
+    }
+    .h1{
+      font-family: Libre Caslon Display;
+     font-size: 70px;
+
+    }
+    .text{
+        padding-top: 20px;
+        font-family: Inter;
+       font-weight: 500;
+       font-style: Medium;
+        font-size: 18px;
+
+
+    }
+}
+
+@media (max-width: 768px) {
+    .bottom-text {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .white-box {
+        margin-top: 100px;
+    }
+
+    .bottom-text h1 {
+        font-size: 38px;
+        width: 100%;
+        height: auto;
+    }
+
+    .text {
+        width: 100%;
+    }
+
+    h2 {
+        margin-left: 20px;
+    }
+
+    .second {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .boxes {
+        width: 100%;
+        max-width: 400px;
+    }
+}
